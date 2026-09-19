@@ -1,2 +1,2 @@
 # git_test
-"Hello Odin!"
+"Im just testing Git and Github"
